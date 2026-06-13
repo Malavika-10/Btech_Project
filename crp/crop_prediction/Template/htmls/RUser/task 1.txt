@@ -1,0 +1,11 @@
+1.write a c prgrm to swap two numbers without using third variable
+i/p;- a=5,b=6
+o/p;-a=6,b=5
+
+2 write a c prgrm to swap two numbers with using third variable
+i/p;- a=5,b=6
+o/p;-a=6,b=5
+3,write a c prgrm to make sum of two digit number 
+i/p:n=34
+o/p:-7
+4. write a c prgrm to perform sum of two numbers without using '+' operator
